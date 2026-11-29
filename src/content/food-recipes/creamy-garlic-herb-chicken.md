@@ -1,7 +1,7 @@
 ---
 title: Creamy Garlic and Herb Chicken with Vegetables
 category: Dinner
-status: idea
+status: favourite
 tags:
   - chicken
   - garlic
@@ -78,8 +78,10 @@ ingredients:
 
   - group: Serving
     items:
-      - name: Rice or potatoes
-        note: Optional, according to preference
+      - name: Rice and cauliflower rice
+        note: A mixture of cooked rice and cauliflower rice is particularly recommended
+      - name: Boiled potatoes
+        note: Optional alternative
 ---
 
 ## Method
@@ -148,15 +150,21 @@ Serve hot, either on its own or with rice or boiled potatoes.
 
 ## Testing and development
 
+
 ### Observations
 
-Not yet tested.
+- First tested in November 2026.
+- An excellent result, immediately rated as a favourite.
+- Less garlic was used than specified in the original recipe.
+- The combination of peas, carrots and pointed cabbage gave the dish a fresh, almost summery character.
+- The quantity of sauce was exactly right for the chicken and vegetables.
+- The dish was served with a mixture of cooked rice and cauliflower rice, which worked exceptionally well.
+- No substantial changes to the base recipe are required.
 
 ### Future improvements
 
-- Evaluate whether the balance between chicken and vegetables is satisfactory.
-- Assess whether 300 ml cooking cream and 400 ml stock produce the desired sauce consistency.
-- Determine whether the sauce benefits from the optional Dijon mustard and lemon juice.
-- Evaluate whether the cabbage retains sufficient texture after simmering.
-- Assess whether the dish needs additional garlic or fresh herbs.
-- Consider replacing some of the cooking cream with blended white beans in a future version to increase fibre and create a naturally creamy sauce.
+- Preserve the existing sauce proportions.
+- Adjust the garlic quantity according to preference.
+- Include a mixture of rice and cauliflower rice as a recommended serving option.
+- Record the proportions of rice and cauliflower rice in a future preparation.
+- Consider testing the full original quantity of garlic, although the milder version was already highly successful.

@@ -179,6 +179,14 @@ Three tank tops.
 
 I was absurdly pleased.
 
+## 24 November: Unintentional Sabotage
+
+With just one week to go before the first present was to be opened, my partner came home with eight electric tealights and two larger electric candles. Under normal circumstances, this would have been an entirely unremarkable purchase. However, electric tealights had been bought, wrapped and assigned to 2 December some time ago.
+
+I could hardly object without explaining why I would prefer him not to buy something I already knew he wanted. So I said nothing. At least there was now absolutely no doubt that I had correctly identified his interests.
+
+The calendar would remain unchanged. Our home would simply be exceptionally well illuminated.
+
 ---
 
 ## The Final Calendar

@@ -1,7 +1,7 @@
 ---
 title: Slow-Braised Beef and Mushroom Stew
 category: Dinner
-status: idea
+status: favourite
 tags:
   - beef
   - mushrooms
@@ -159,16 +159,22 @@ The stew can also be served on its own, as it contains a substantial quantity of
 
 ## Testing and development
 
+
 ### Observations
 
-Not yet tested.
+- First tested on 22 November 2026.
+- An outstanding success, with excellent flavour and aroma throughout the slow cooking process.
+- The beef became exceptionally tender and fell apart easily.
+- The flavour of the stew was considered perfect, requiring no changes to the seasoning or sauce.
+- Served with homemade skyr rolls, which worked well.
+- Mashed potatoes would be the preferred accompaniment next time.
+- A larger quantity of carrots was suggested, with some added at the beginning of braising to help thicken the sauce.
 
 ### Future improvements
 
-- Evaluate whether 400 ml red wine provides the desired balance of acidity and richness.
-- Assess whether 700 ml beef stock produces the correct sauce consistency after braising.
-- Determine whether the sauce benefits from additional reduction at the end of cooking.
-- Evaluate whether the carrots retain sufficient texture when added during the final 40-45 minutes.
-- Assess whether separately browned mushrooms provide sufficient depth of flavour.
-- Consider adding a small amount of balsamic vinegar if the finished sauce needs additional acidity.
-- Consider increasing the mushroom quantity in a future version if a higher vegetable-to-meat ratio is desired.
+- Preserve the original sauce ingredients and seasoning.
+- Test increasing the carrots from 700 g to approximately 1,000 g.
+- Add 400 g finely chopped carrots at the beginning of braising to allow them to soften and partially break down.
+- Add the remaining 600 g carrots during the final 40–45 minutes to retain some texture.
+- Serve with mashed potatoes when practical.
+- Avoid scheduling this dish immediately after another meal featuring mashed potatoes.

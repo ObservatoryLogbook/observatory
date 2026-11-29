@@ -1,7 +1,7 @@
 ---
 title: Burning Love (Brændende Kærlighed)
 category: Dinner
-status: idea
+status: favourite
 tags:
   - danish
   - comfort-food
@@ -148,16 +148,21 @@ ingredients:
 
 ## Testing and development
 
+
 ### Observations
 
-Not yet tested.
+- First tested on 21 November 2026.
+- An outstanding success, immediately rated as one of the very best favourite recipes.
+- Every component worked exceptionally well, including the potato and cauliflower mash with Philadelphia cream cheese.
+- The roasted beetroot was an excellent alternative to traditional pickled beetroot.
+- The caramelised onions were particularly popular.
+- Larger quantities of onions, beetroot, bacon and mash would all have been welcome.
+- Diced sausages were suggested as a possible alternative to bacon, although bacon remains part of the traditional character of the dish.
 
 ### Future improvements
 
-- Evaluate whether the ratio of 1,500 g potatoes to 900 g cauliflower produces the desired mash consistency.
-- Assess whether 200 g Philadelphia cream cheese provides sufficient richness without making the mash too heavy.
-- Determine whether the mash needs the full 150 ml milk or whether the cauliflower provides enough moisture.
-- Evaluate whether roasted beetroot provides a satisfactory alternative to traditional pickled beetroot.
-- Adjust the balsamic vinegar to achieve the right balance of sweetness and acidity.
-- Assess whether 800 g caramelised onions provides the desired balance between mash and toppings.
-- Consider adding a small amount of finely chopped chives for freshness in a future version.
+- Preserve the original preparation and flavour combinations.
+- Consider increasing the caramelised onions from 800 g to 1,000–1,200 g.
+- Consider increasing the roasted beetroot from 1,000 g to 1,200–1,500 g.
+- Increase the bacon if a more generous topping is desired.
+- Keep diced sausages as an optional variation rather than replacing the bacon in the base recipe.

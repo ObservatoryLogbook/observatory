@@ -132,16 +132,24 @@ ingredients:
 
 ## Testing and development
 
+
 ### Observations
 
-Not yet tested.
+- An improvised version was prepared on 24 November 2026, but the original recipe was not followed.
+- The potatoes were partially roasted before the remaining ingredients were prepared.
+- The sausages were taken directly from the freezer, complicating the coordination of cooking times.
+- White cabbage cut into eighths remained considerably firmer than desired.
+- The red onions were cooked satisfactorily.
+- The potatoes did not reach the desired texture.
+- The skyr dressing was omitted.
+- The apple and thyme sausages themselves had an excellent flavour.
+- The overall result was disappointing, but the substantial deviations from the original method prevent a meaningful evaluation of the recipe.
 
 ### Future improvements
 
-- Evaluate whether 550 g sausages provides a satisfactory balance with the potatoes and vegetables.
-- Assess whether the apple flavour in the sausages is sufficiently pronounced without additional apple.
-- Determine whether one roasted apple provides the right amount of sweetness.
-- Evaluate whether the cabbage retains enough texture after roasting.
-- Assess whether the potatoes become sufficiently golden and crisp when cooked on a separate tray.
-- Determine whether the garlic and lemon skyr dressing complements the apple and thyme flavours.
-- Consider adding a small amount of cider vinegar to the roasted vegetables in a future version if additional acidity is needed.
+- Test the original recipe as written before making substantial changes.
+- Defrost the sausages in the refrigerator before cooking.
+- If using white cabbage rather than pointed cabbage, cut it into smaller pieces or allow additional cooking time.
+- Coordinate the roasting times of the potatoes, vegetables and sausages.
+- Include the garlic and lemon skyr dressing in the next test.
+- Evaluate the balance between the apple and thyme flavours and the acidity of the dressing.
