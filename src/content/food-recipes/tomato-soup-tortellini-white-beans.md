@@ -1,0 +1,72 @@
+---
+title: Tomato Soup with Tortellini and White Beans
+category: Dinner
+status: idea
+tags:
+  - soup
+  - pasta
+  - beans
+  - spinach
+  - quick
+ingredients:
+  - group: Soup
+    items:
+      - name: Ready-made tomato soup
+        amount: 1500
+        unit: ml
+      - name: Fresh tortellini
+        amount: 500
+        unit: g
+        note: Preferably spinach and ricotta
+      - name: White beans
+        amount: 500
+        unit: g
+        note: Drained weight
+      - name: Frozen spinach
+        amount: 300
+        unit: g
+      - name: Hot paprika
+        amount: 1
+        unit: tsp
+        note: Optional
+      - name: Salt
+        note: To taste
+      - name: Black pepper
+        note: To taste
+      - name: Water
+        note: If needed to adjust consistency
+
+  - group: To serve
+    items:
+      - name: Parmesan
+        amount: 75
+        unit: g
+---
+
+## Method
+
+### Preparing the soup
+
+1. Heat the tomato soup in a large saucepan with the drained beans and frozen spinach.
+2. Bring to a gentle simmer, ensuring the spinach is fully heated.
+3. Add the tortellini and cook according to the packet instructions.
+4. Adjust the consistency with a little water if necessary. Season with salt, pepper and optional hot paprika.
+5. Serve with grated Parmesan.
+
+## Notes
+
+- This recipe uses ready-made soup to minimise preparation time.
+- Refrigerate leftovers promptly rather than keeping the soup warm for extended periods, as the tortellini may soften excessively.
+- Reheat until piping hot.
+
+## Testing and development
+
+### Observations
+
+Not yet tested.
+
+### Future improvements
+
+- Evaluate the balance between soup, tortellini and beans.
+- Assess the seasoning and consistency.
+- Evaluate the texture of the tortellini after reheating.
