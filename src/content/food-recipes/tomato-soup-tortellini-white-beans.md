@@ -63,7 +63,7 @@ ingredients:
 
 ### Observations
 
-Not yet tested.
+The tomato and spinach soup base was tested on 10 December 2026 using 2 litres of Arla fresh tomato soup and 300 g frozen spinach. One serving with meatballs and spinach and ricotta tortellini was very well received. The remaining soup was reserved for a separate serving with tortellini and beans. The original recipe has not yet been evaluated as written and remains an idea.
 
 ### Future improvements
 
