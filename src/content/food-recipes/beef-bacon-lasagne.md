@@ -1,7 +1,7 @@
 ---
 title: Beef and Bacon Lasagne with Cottage Cheese
 category: Dinner
-status: idea
+status: favourite
 tags:
   - beef
   - bacon
@@ -63,18 +63,25 @@ ingredients:
 
   - group: Lasagne and cheese sauce
     items:
-      - name: Dried lasagne sheets
-        amount: 500
+      - name: Dried wholewheat lasagne sheets
+        amount: 575
         unit: g
       - name: Mornay sauce
         amount: 1000
         unit: ml
+        note: Arla Mornay Sauce Let
       - name: Cottage cheese
         amount: 600
         unit: g
-      - name: Grated cheese
-        amount: 300
+        note: 4.5% fat
+      - name: Grated mozzarella
+        amount: 150
         unit: g
+        note: Cheasy, 13% fat
+      - name: Grated cheese
+        amount: 150
+        unit: g
+        note: Protein Lab
 ---
 
 ## Method
@@ -97,6 +104,7 @@ ingredients:
 ## Notes
 
 - The recipe makes two large dishes suitable for batch cooking.
+- If freezing one dish, aim for a fully cooked lasagne with a less browned cheese topping, leaving the final browning for reheating.
 - Cool any lasagne intended for freezing promptly in smaller containers, freeze, defrost in the refrigerator and reheat until piping hot.
 - Bacon, Mornay sauce and cheese contribute salt; adjust seasoning accordingly.
 
@@ -104,10 +112,8 @@ ingredients:
 
 ### Observations
 
-Not yet tested in this formulation.
+Tested on 6 December 2026. Both diners rated the lasagne a favourite. The sauce was creamy, the proportions of meat sauce, cheese sauce and pasta were excellent, and the hot paprika provided a gentle heat. The second dish was frozen and reheated on 9 December with excellent results.
 
 ### Future improvements
 
-- Evaluate the flavour contribution of the bacon.
-- Assess the consistency of the Mornay and cottage cheese mixture and the balance between sauce and pasta.
-- Evaluate the texture after freezing and reheating.
+None identified.
