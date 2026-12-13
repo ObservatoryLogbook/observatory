@@ -1,18 +1,9 @@
 ## Navigation og design
 - [ ] Afklar behov og løsning for søgning i Observatory.
-- [x] Gennemgående design audit af sider og undersider, samt oprydning i CSS
-
-## Training history
-- [x] Registrér træningsdage uafhængigt af topsæt.
-- [x] Vis træningsdage i en kalender med én række pr. måned og én kasse pr. dato.
-- [x] Overfør historiske træningsdatoer fra Apple Notes, og skeln mellem fridage og manglende registreringer.
 
 ## Domæne og besøgsstatistik
 - [ ] Undersøg og opsæt et eget domæne til Observatory.
 - [ ] Afklar, hvad besøgsstatistik skal fortælle, og vælg en passende løsning.
-
-## iPhone-workflow
-- [x] Etablér et Logbook-workflow med kladde, redigering og publicering fra iPhone uden computer.
 
 ## P-i-c trail E Egg
 - [ ] Afklar første etape.
@@ -33,7 +24,7 @@
 ## Idéer til senere
 - Overvej en selvstændig FFMI-historikgraf.
 - Undersøg relevante data fra Apple Health og øvrige søvnkilder.
-- Overvej en Metabolism-side til energiindtag og -forbrug.
+- Overvej en Nutrition / Metabolism-side til energiindtag og -forbrug.
 - Overvej Medical Journal som en tværgående fortolkningslayer i Sick Bay.
 
 ## Konsolidering og indhold
