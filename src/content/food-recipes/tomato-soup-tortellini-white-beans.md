@@ -1,5 +1,5 @@
 ---
-title: Tomato Soup with Tortellini and White Beans
+title: Tomato Soup with Filled Pasta and White Beans
 category: Dinner
 status: idea
 tags:
@@ -14,10 +14,10 @@ ingredients:
       - name: Ready-made tomato soup
         amount: 1500
         unit: ml
-      - name: Fresh tortellini
+      - name: Fresh filled pasta
         amount: 500
         unit: g
-        note: Preferably spinach and ricotta
+        note: Ravioli or tortellini with spinach and ricotta
       - name: White beans
         amount: 500
         unit: g
@@ -49,24 +49,25 @@ ingredients:
 
 1. Heat the tomato soup in a large saucepan with the drained beans and frozen spinach.
 2. Bring to a gentle simmer, ensuring the spinach is fully heated.
-3. Add the tortellini and cook according to the packet instructions.
+3. Add the filled pasta and cook according to the packet instructions.
 4. Adjust the consistency with a little water if necessary. Season with salt, pepper and optional hot paprika.
 5. Serve with grated Parmesan.
 
 ## Notes
 
 - This recipe uses ready-made soup to minimise preparation time.
-- Refrigerate leftovers promptly rather than keeping the soup warm for extended periods, as the tortellini may soften excessively.
+- Refrigerate leftovers promptly rather than keeping the soup warm for extended periods, as the pasta may soften excessively.
 - Reheat until piping hot.
 
 ## Testing and development
 
 ### Observations
 
-The tomato and spinach soup base was tested on 10 December 2026 using 2 litres of Arla fresh tomato soup and 300 g frozen spinach. One serving with meatballs and spinach and ricotta tortellini was very well received. The remaining soup was reserved for a separate serving with tortellini and beans. The original recipe has not yet been evaluated as written and remains an idea.
+The tomato and spinach soup base was tested on 10 December 2026 using 2 litres of Arla fresh tomato soup and 300 g frozen spinach. One serving with meatballs and spinach and ricotta tortellini was very well received. The remaining soup was reserved for a separate serving with tortellini and beans. The inexpensive tortellini received mixed feedback: one diner enjoyed them, while the other found them floury and preferred flat, round filled pasta. The original recipe has not yet been evaluated as written and remains an idea.
 
 ### Future improvements
 
-- Evaluate the balance between soup, tortellini and beans.
+- Try ravioli or ravioloni instead of tortellini.
+- Evaluate the balance between soup, filled pasta and beans.
 - Assess the seasoning and consistency.
-- Evaluate the texture of the tortellini after reheating.
+- Evaluate the texture of the filled pasta after reheating.
