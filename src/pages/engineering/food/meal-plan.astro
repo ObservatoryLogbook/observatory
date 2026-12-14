@@ -1,8 +1,8 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
-import { getLatestMealPlan } from "../../../lib/meal-plan.ts";
+import { getMealPlans } from "../../../lib/meal-plan.ts";
 
-const plan = await getLatestMealPlan();
+const plans = await getMealPlans();
 
 const dateFormatter = new Intl.DateTimeFormat("en-GB", {
     weekday: "long",
@@ -21,8 +21,8 @@ const dateFormatter = new Intl.DateTimeFormat("en-GB", {
             </p>
         </header>
 
-        {plan ? (
-            <section class="meal-plan__days">
+        {plans.length ? plans.map((plan, index) => (
+            <section class="meal-plan__days" data-start-date={plan.data.startDate.toISOString().slice(0, 10)} hidden={index !== plans.length - 1}>
                 {plan.data.days.map((day) => (
                     <section
                         class="meal-plan__day"
@@ -62,9 +62,10 @@ const dateFormatter = new Intl.DateTimeFormat("en-GB", {
                     </section>
                 ))}
             </section>
-        ) : (
+        )) : (
             <p>No meal plan is currently available.</p>
         )}
+        <p class="meal-plan__not-started" hidden>No meal plan is currently available.</p>
     </main>
 </BaseLayout>
 
@@ -88,6 +89,12 @@ const dateFormatter = new Intl.DateTimeFormat("en-GB", {
     function highlightToday() {
         const today = getTodayInCopenhagen();
 
+        const plans = Array.from(document.querySelectorAll<HTMLElement>(".meal-plan__days"));
+        const active = plans.find((plan) => (plan.dataset.startDate ?? "") <= today);
+        plans.forEach((plan) => { plan.hidden = plan !== active; });
+        const empty = document.querySelector<HTMLElement>(".meal-plan__not-started");
+        if (empty) empty.hidden = Boolean(active) || plans.length === 0;
+
         document.querySelectorAll<HTMLElement>(
             ".meal-plan__day"
         ).forEach((day) => {
@@ -109,6 +116,8 @@ const dateFormatter = new Intl.DateTimeFormat("en-GB", {
     }
 
     highlightToday();
+
+    window.setInterval(highlightToday, 60_000);
 
     document.addEventListener(
         "visibilitychange",
