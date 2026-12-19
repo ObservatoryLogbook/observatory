@@ -5,7 +5,7 @@ date: 2026-08-31
 
 I didn't sleep well last night. I kept tossing and turning, and I felt like I was waking up all the time without ever really waking up. The cause? Probably stress-related. We have a big application deadline tomorrow at work, and our work starts immediately afterwards, screening and preparing applications for further processing.
 
-At the same time, we are preparing contract negotiations with three teams who will receive large grants — the largest in the history of the foundation.
+At the same time, we are preparing for a particularly demanding round of contract negotiations, which will require a considerable amount of preparation and coordination.
 
 On top of that, I am still starting a new team, and things are a little up in the air on many fronts. Busy times!
 

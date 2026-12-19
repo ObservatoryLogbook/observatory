@@ -13,6 +13,6 @@ Leadership is strategy, decisions, priorities and turning ideas into reality thr
 
 But leadership is also profoundly human. It requires attention, presence and an awareness of when somebody needs you to stop managing the work and simply be their manager. Sometimes that means that whatever else seemed important five minutes earlier simply has to wait.
 
-Perhaps that is why the absence of leadership can be felt so immediately as well. Responsibility is considerably easier to carry when you know that somebody is standing behind you.
+Perhaps that is why knowing that somebody is standing behind you matters so much. Regardless of where we sit in an organisation, we all need that sense of support from time to time.
 
-Today I needed to provide that presence. I could also have used some myself.
+Today was a good reminder of how important it is to provide that support to others.

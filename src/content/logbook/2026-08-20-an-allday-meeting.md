@@ -5,7 +5,7 @@ date: 2026-08-20
 
 Some days are unique. Today was such a day.
 
-One of the primary goals of the organisation I work for is to support independent basic research. Today we did so to the tune of DKK 150 million, or approximately EUR 20 million. Following a process that started more than two years ago, today was the culmination: the final decisions were made about whom to support and with how much.
+One of the primary goals of the organisation I work for is to support independent basic research. Today marked an important milestone in a major initiative that we had been working on for more than two years. It is immensely rewarding to see years of preparation translate into tangible opportunities for researchers.
 
 It is a unique feeling to sit in the room when such decisions are made. My role is not to make the decisions, but to do everything I can to support the people who do. Today, that role expanded to supporting the applicants who came in for interviews with the decision-makers. There is a very special atmosphere on a day like this.
 

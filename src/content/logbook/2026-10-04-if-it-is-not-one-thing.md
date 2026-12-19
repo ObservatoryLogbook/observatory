@@ -38,11 +38,11 @@ We also called my grandmother to wish her a happy 96th birthday. She is now a de
 
 And then the emails arrived.
 
-Something fairly critical had gone wrong at work, at exactly the wrong moment. What followed was a small Sunday-afternoon emergency operation: messages, temporary workarounds, people contacted and troubleshooting initiated.
+An unexpected complication at work required my attention, and a rather substantial part of Sunday afternoon suddenly disappeared.
 
-It is still not fixed. At this point, however, it is also no longer mine to fix. Someone else has the problem now and has promised to let me know when it is resolved.
+I have done what I can for now, and the next steps are in good hands.
 
-There is a phrase we use at work:
+Some days, there really is only one appropriate expression:
 
 *If it isn't one thing, it's fucking another.*
 
