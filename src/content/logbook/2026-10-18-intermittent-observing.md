@@ -5,7 +5,7 @@ projects:
   - observatory
 ---
 
-There is no doubt that Observatory serves as an escape for me. Especially these days, when work doesn't just leave me stimulated, but overstimulated. When that happens, I need to withdraw and focus on one or a few things, preferably on my own. Observatory has been perfect for that.
+There is no doubt that Observatory serves as a creative outlet for me. Especially these days, when work is both intellectually stimulating and mentally demanding. After particularly intense days, I need some quiet time to focus on one or a few things, preferably on my own. Observatory has been perfect for that.
 
 What really works for me is that I get to do a bit of programming, design something that lowers barriers and simply works the way I want it to, and gradually build something that feels entirely my own. Perhaps more importantly, through my daily observations, I also get to reflect on the day and write about it. I genuinely enjoy both aspects, as well as the more technical side of Observatory, even if, for now, the audience is just me.
 

@@ -7,7 +7,7 @@ Almost nine hours of sleep will definitely do the trick. Even though I did wake 
 
 I continued with the new training programme, today focusing on the posterior chain from the hamstrings, through the glutes, to the lower back. And with a little quads and skipping thrown in, just for the fun of it. It was actually really good, especially afterwards.
 
-We welcomed a new colleague to my team today, the second in just two weeks. And hopefully with a third on the way. The team is slowly but steadily growing more focused, and I can see strong potential for growth in terms of capabilities and competencies with the new recruitments, which is fantastic. I fear that it might be difficult to ensure that the everyday administrative tasks still get done while we also have fun developing and growing.
+We welcomed a new colleague to my team today, the second in just two weeks. With the new recruitments, I can see strong potential for growth in terms of capabilities and competencies, which is fantastic. The challenge will be to make room for that development while keeping our everyday administrative tasks running smoothly.
 
 Today we also closed two application rounds. It is interesting for me, because I have written countless applications for telescopes, for funding, for jobs, you name it. And submitting an application is always the culmination of a very focused period of work. Here it is the opposite: we have spent the last six months preparing for just this day. And now all of our preparatory work kicks into play — it will definitely be a number of interesting weeks ahead of us!
 

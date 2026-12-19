@@ -17,8 +17,8 @@ The afternoon was mostly spent in Observatory, where Cardiovascular went from an
 
 And then there was everything happening outside Observatory.
 
-A message earlier in the day had revealed that a rather large decision had apparently been understood rather differently by two people. That produced several hours of a slightly unpleasant feeling in my stomach while I waited for the evening and tried, with some success, to distract myself by building blood-pressure graphs.
+An apparent misunderstanding had been occupying my thoughts for much of the day, and I tried, with some success, to distract myself by building blood-pressure graphs.
 
-Fortunately, the evening brought conversation rather than catastrophe. What had felt alarmingly consequential turned out to be a misunderstanding.
+Fortunately, the evening brought conversation rather than catastrophe. What had seemed rather worrying turned out to be a much smaller problem than I had imagined.
 
 Some days have a theme. This one mostly had range.

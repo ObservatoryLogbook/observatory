@@ -7,7 +7,7 @@ projects:
 
 At work, we are slowly beginning to work in a more project-oriented way, which of course raises a number of questions: what is a project, who are project owners and who are project leaders, what phases does a project go through, what kind of statuses should we use, etc. And not least, what tool should we use for managing projects across the organisation?
 
-The choice has fallen on Monday.com. Back in February, we had one of the most horrendous two-day courses I have ever attended. It was so bad that the organisers decided to give us a free one-day course with an experienced project leader who was also a Monday.com expert. Which was perfect, because he could give us an introduction not only to the tool, but also to the whole culture surrounding project management. A very interesting day at a very interesting location in the Meatpacking District of Copenhagen, but also a very intense one.
+The choice has fallen on Monday.com. Back in February, we attended a two-day course that had left me with more questions than answers. Today, we had a follow-up session with an experienced project leader who was also a Monday.com expert. Which was perfect, because he could give us an introduction not only to the tool, but also to the whole culture surrounding project management. A very interesting day at a very interesting location in the Meatpacking District of Copenhagen, but also a very intense one.
 
 On top of that, I slept poorly last night, so I was a bit off.
 

@@ -3,7 +3,7 @@ title: Rocket science
 date: 2026-09-09
 ---
 
-About a week ago, I got a new iPad Pro from work. I use it as my second screen at home, and it is where Kepler lives and resides. The iPad Pro came with a keyboard, which I love. However, it has one major drawback.
+About a week ago, I started using a new iPad Pro with a keyboard. It now serves as my second screen at home, and it is where Kepler lives and resides. I love the keyboard. However, it has one major drawback.
 
 Before the new iPad Pro, I used a very old iPad which only had the on-screen keyboard. With that, I could easily access emojis, and I really like using emojis sparingly. That isn't quite as easy with the new keyboard, so I have gone old school and started using ASCII "emojis".
 
