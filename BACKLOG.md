@@ -1,5 +1,8 @@
 ## Navigation og design
 - [ ] Afklar behov og løsning for søgning i Observatory.
+- [ ] Observatory: Night Shift. Udvikl et mørkt tema inspireret af rødt observationslys, med varme rødlige og kobberfarvede nuancer.
+      Bevar det eksisterende lyse designsprog, og lad temaet følge systemets indstillinger.
+      Brug fælles CSS-farvevariabler, og kontrollér læsbarhed, figurer og kontraster i begge temaer på mobil og desktop.
 
 ## Domæne og besøgsstatistik
 - [ ] Undersøg og opsæt et eget domæne til Observatory.
