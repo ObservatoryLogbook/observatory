@@ -12,7 +12,7 @@ ingredients:
   - group: Soup
     items:
       - name: Ready-made tomato soup
-        amount: 1500
+        amount: 2000
         unit: ml
       - name: Fresh filled pasta
         amount: 500
@@ -39,8 +39,9 @@ ingredients:
   - group: To serve
     items:
       - name: Parmesan
-        amount: 75
+        amount: 40
         unit: g
+        optional: true
 ---
 
 ## Method
@@ -51,7 +52,7 @@ ingredients:
 2. Bring to a gentle simmer, ensuring the spinach is fully heated.
 3. Add the filled pasta and cook according to the packet instructions.
 4. Adjust the consistency with a little water if necessary. Season with salt, pepper and optional hot paprika.
-5. Serve with grated Parmesan.
+5. Serve with grated Parmesan, if desired.
 
 ## Notes
 
