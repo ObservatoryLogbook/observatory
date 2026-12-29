@@ -20,7 +20,7 @@
     height: 2.25rem;
     flex: 0 0 auto;
 
-    color: #68705f;
+    color: var(--green-accent);
     stroke-width: 1.6;
 }
 
@@ -32,7 +32,7 @@
 .observatory-card__label {
     margin-bottom: 0.75rem;
 
-    color: #73796d;
+    color: var(--text-muted);
 
     font-size: 0.75rem;
     font-weight: 600;
@@ -50,7 +50,7 @@
 .observatory-card__content li {
     padding: 0.4rem 0;
 
-    border-bottom: 1px solid rgb(104 112 95 / 20%);
+    border-bottom: 1px solid var(--line-subtle);
 
     font-size: 0.95rem;
     line-height: 1.45;

@@ -156,7 +156,7 @@
 .project-content h3 {
     margin: 3rem 0 1.25rem;
 
-    color: #68705f;
+    color: var(--text-muted);
     font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 0.09em;
@@ -185,8 +185,8 @@
     margin: 2rem 0;
     padding-left: 1.25rem;
 
-    color: #555b52;
-    border-left: 2px solid #a9afa2;
+    color: var(--text-secondary);
+    border-left: 2px solid var(--green-accent);
 }
 
 .project-content pre {
@@ -203,7 +203,7 @@
 .project-content pre code {
     padding: 0;
 
-    color: #343834 !important;
+    color: var(--text-primary) !important;
     background: transparent !important;
 
     font-size: 0.9rem;
@@ -267,8 +267,8 @@
 .project-content :not(pre) > code {
     padding: 0.1rem 0.35rem;
 
-    color: #343834;
-    background: #eef1eb;
+    color: var(--text-primary);
+    background: var(--green-surface);
     border-radius: 0.2rem;
 
     font-size: 0.9em;

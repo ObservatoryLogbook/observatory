@@ -61,7 +61,7 @@
 }
 
 .observation-number {
-    color: #9a9d96;
+    color: var(--text-muted);
 
     font-size: 0.8rem;
     font-weight: 300;
@@ -174,8 +174,8 @@
     margin: 2rem 0;
     padding-left: 1.25rem;
 
-    color: #555b52;
-    border-left: 2px solid #a9afa2;
+    color: var(--text-secondary);
+    border-left: 2px solid var(--green-accent);
 }
 
 .logbook-entry__content img {

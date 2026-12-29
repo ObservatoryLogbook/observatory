@@ -16,7 +16,7 @@
     height: 2.5rem;
     flex: 0 0 auto;
     margin-top: 0.45rem;
-    color: #68705f;
+    color: var(--green-accent);
     stroke-width: 1.6;
 }
 

@@ -3,13 +3,15 @@
    ========================================================= */
 
 :root {
+    color-scheme: light;
+
     /* Colour */
     --green-surface: #edf0e8;
     --green-accent: #7d8973;
 
     --text-primary: #222;
     --text-secondary: #53584f;
-    --text-muted: #70756c;
+    --text-muted: #686e64;
     --text-meta: #8a8e87;
 
     --line-default: #deded8;
@@ -20,5 +22,40 @@
     --surface-neutral: #f1f2ee;
 
     --chart-data: #6f756b;
+
+    --icon-brand: var(--text-secondary);
+
+    --shadow-rgb: 34 34 34;
 }
 
+/* =========================================================
+   Night Shift
+   ========================================================= */
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+
+        /* Colour */
+        --green-surface: #462b29;
+        --green-accent: #d49a88;
+
+        --text-primary: #ede3de;
+        --text-secondary: #c9b9b2;
+        --text-muted: #b5a19a;
+        --text-meta: #aa9993;
+
+        --line-default: #604643;
+        --line-subtle: #382d2c;
+        --line-green: #704a46;
+
+        --page-background: #1c1818;
+        --surface-neutral: #262020;
+
+        --chart-data: #d49a88;
+
+        --icon-brand: var(--green-accent);
+
+        --shadow-rgb: 0 0 0;
+    }
+}
