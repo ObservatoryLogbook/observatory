@@ -36,9 +36,9 @@ p {
 h1 {
     margin-bottom: 1rem;
 
-    font-size: clamp(2.6rem, 7vw, 4.5rem);
+    font-size: clamp(2rem, 5vw, 3.25rem);
     font-weight: 500;
-    line-height: 1.05;
+    line-height: 1.12;
     letter-spacing: -0.035em;
 }
 

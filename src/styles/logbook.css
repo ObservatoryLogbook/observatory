@@ -119,10 +119,6 @@
 
 .logbook-entry__header h1 {
     margin: 0;
-
-    font-size: clamp(2.25rem, 6vw, 3.75rem);
-    line-height: 1.05;
-    letter-spacing: -0.035em;
 }
 
 .logbook-entry__content {
