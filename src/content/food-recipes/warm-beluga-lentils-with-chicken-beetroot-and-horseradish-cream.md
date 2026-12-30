@@ -1,7 +1,7 @@
 ---
 title: Warm Beluga Lentils with Chicken, Beetroot and Horseradish Cream
 category: Dinner
-status: idea
+status: tested
 tags:
   - lentils
   - chicken
@@ -65,8 +65,9 @@ ingredients:
         amount: 200
         unit: g
       - name: Freshly grated horseradish
-        amount: "1–2"
-        unit: tbsp
+        amount: 40
+        unit: g
+        note: Tested amount; very pungent. See Future improvements.
       - name: Lemon juice
         amount: 1
         unit: tbsp
@@ -92,8 +93,11 @@ ingredients:
 
 ### Observations
 
-Not yet tested.
+- The roasted beetroot paired particularly well with the horseradish cream.
+- Using 40 g of freshly grated horseradish produced an excessively pungent cream for some tastes. Adding approximately 100 g of cottage cheese to dilute it did not sufficiently reduce the intensity.
+- An enjoyable dish, but not a household favourite.
 
 ### Future improvements
 
-- Assess the horseradish intensity and the balance of acidity against the sweet beetroot.
+- For a milder cream, start with 5–10 g of freshly grated horseradish and adjust to taste. This quantity has not yet been tested.
+- Alternatively, prepare the cottage cheese and skyr cream without horseradish and add it to individual portions to taste.
