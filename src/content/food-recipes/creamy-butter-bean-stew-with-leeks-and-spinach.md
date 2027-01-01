@@ -1,7 +1,7 @@
 ---
 title: Creamy Butter Bean Stew with Leeks and Spinach
 category: Dinner
-status: idea
+status: tested
 tags:
   - vegetarian
   - butter-beans
@@ -75,7 +75,7 @@ ingredients:
 
 ## Notes
 
-- Aim for a thick, creamy stew, not a soup. Serve on its own or with bread.
+- Aim for a creamy stew. It may look rather thin whilst hot but thickens considerably after a short rest, so avoid reducing it too far. Serve on its own or with rye bread.
 - Chopped spinach is preferred to whole-leaf spinach for a softer texture.
 - Refrigerate leftovers promptly and reheat until piping hot.
 
@@ -83,8 +83,8 @@ ingredients:
 
 ### Observations
 
-Not yet tested. The blended-bean technique worked well in a previous Mediterranean bean stew.
+Tested on 30 December 2026 with excellent results. The stew initially appeared rather thin, but thickened noticeably and quickly as it cooled slightly, becoming creamy both in the pan and on the plate. Rye bread was an excellent accompaniment. Both diners enjoyed the dish.
 
 ### Future improvements
 
-- Assess the thickness and seasoning of the sauce.
+- No substantial changes are required. Allow the stew to rest briefly before judging the final consistency.

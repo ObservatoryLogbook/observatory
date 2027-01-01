@@ -55,6 +55,12 @@ ingredients:
         note: Optional
 ---
 
+## Planned smaller-batch variation
+
+For the next test, use 10 eggs, 900 g potatoes, 300–400 g drained preserved button mushrooms (or 500 g fresh mushrooms), 400–450 g spinach, 2 onions, 300 g cottage cheese, 150–200 g feta, 2 tbsp olive oil, salt, black pepper and optional dried oregano. These quantities are a proposal rather than the tested formulation.
+
+Drain preserved mushrooms thoroughly and fry briefly to remove any excess moisture. Follow the method below, checking the centre after approximately 30 minutes as the smaller batch may take less time to set.
+
 ## Method
 
 ### Preparing the vegetables
@@ -133,3 +139,4 @@ The frittata can be served on its own or accompanied by a simple green salad or 
 - Consider retaining the increased cottage cheese quantity for additional moisture.
 - Evaluate whether adding feta improves the flavour and perceived richness.
 - Record the actual baking time in a future test.
+- Evaluate the smaller-batch variation above, including the addition of feta and the use of preserved mushrooms.

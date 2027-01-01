@@ -1,7 +1,7 @@
 ---
 title: Roast Veal Loin with Hasselback Potatoes and Mushroom Sauce
 category: Dinner
-status: idea
+status: tested
 tags:
   - veal
   - potatoes
@@ -121,8 +121,10 @@ Steam the beans until tender and toss with shallots sautéed in butter. Season t
 
 ### Observations
 
-Not yet tested.
+Tested on 31 December 2026. The Hasselback potatoes and mushroom sauce were excellent and require no changes. The veal was cooked to a measured core temperature of 62°C, the thermometer's suggested medium setting. It was good, but a slightly pinker result would be preferred. A tough strip of sinew on the top of the joint was difficult to remove and detracted from the texture. The complete meal was very well received, including when reheated for later serving.
 
 ### Future improvements
 
-- Assess the timings when using a single oven and the consistency of the sauce.
+- Choose a well-trimmed loin or remove the tough surface sinew before roasting where practicable.
+- Consider a slightly pinker result in a future test, following the supplier's cooking guidance and accounting for carry-over cooking during resting. No alternative temperature has yet been tested.
+- Preserve the potato and sauce recipes.

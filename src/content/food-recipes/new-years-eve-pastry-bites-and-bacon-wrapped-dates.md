@@ -1,7 +1,7 @@
 ---
 title: New Year's Eve Pastry Bites and Bacon-Wrapped Dates
 category: Snacks
-status: idea
+status: favourite
 tags:
   - festive
   - puff-pastry
@@ -46,8 +46,8 @@ Serve as savoury snacks before the main course.
 
 ### Observations
 
-The combination is an established New Year's Eve tradition; the specified quantities and additional cheese twists have not yet been evaluated together.
+The sausage-filled pastry bites and bacon-wrapped dates are an established New Year's Eve favourite, prepared for more than 25 years and enjoyed again on 31 December 2026. No changes to the traditional bites are desired. The additional cheese twists and their allocation have not been independently evaluated.
 
 ### Future improvements
 
-- Assess the pastry allocation between sausage rolls and cheese twists.
+- No changes to the established sausage rolls and bacon-wrapped dates are planned.

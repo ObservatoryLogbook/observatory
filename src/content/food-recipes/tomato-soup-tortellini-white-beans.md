@@ -1,7 +1,7 @@
 ---
 title: Tomato Soup with Filled Pasta and White Beans
 category: Dinner
-status: idea
+status: tested
 tags:
   - soup
   - pasta
@@ -17,7 +17,7 @@ ingredients:
       - name: Fresh filled pasta
         amount: 500
         unit: g
-        note: Ravioli or tortellini with spinach and ricotta
+        note: Ravioli or tortellini; beef-filled tortellini also work well
       - name: White beans
         amount: 500
         unit: g
@@ -64,11 +64,9 @@ ingredients:
 
 ### Observations
 
-The tomato and spinach soup base was tested on 10 December 2026 using 2 litres of Arla fresh tomato soup and 300 g frozen spinach. One serving with meatballs and spinach and ricotta tortellini was very well received. The remaining soup was reserved for a separate serving with tortellini and beans. The inexpensive tortellini received mixed feedback: one diner enjoyed them, while the other found them floury and preferred flat, round filled pasta. The original recipe has not yet been evaluated as written and remains an idea.
+The tomato and spinach soup base was tested on 10 December 2026 using 2 litres of Arla fresh tomato soup and 300 g frozen spinach. One serving with meatballs and spinach and ricotta tortellini was very well received. The remaining soup was reserved for a separate serving with tortellini and beans. The inexpensive tortellini received mixed feedback: one diner enjoyed them, while the other found them floury and preferred flat, round filled pasta. On 28 December 2026 the planned soup with white beans was successfully tested, using beef-filled tortellini cooked according to the packet instructions. Both diners enjoyed it. Active preparation took approximately three minutes, making it a particularly useful low-effort dinner.
 
 ### Future improvements
 
-- Try ravioli or ravioloni instead of tortellini.
-- Evaluate the balance between soup, filled pasta and beans.
-- Assess the seasoning and consistency.
+- Ravioli or ravioloni remain an alternative; properly cooked tortellini also worked well.
 - Evaluate the texture of the filled pasta after reheating.

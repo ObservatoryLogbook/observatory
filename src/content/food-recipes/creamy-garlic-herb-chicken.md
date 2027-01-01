@@ -168,3 +168,4 @@ Serve hot, either on its own or with rice or boiled potatoes.
 - Include a mixture of rice and cauliflower rice as a recommended serving option.
 - Record the proportions of rice and cauliflower rice in a future preparation.
 - Consider testing the full original quantity of garlic, although the milder version was already highly successful.
+- For the next planned preparation, use 400 g carrots if available and substitute finely shredded white cabbage for pointed cabbage if necessary. White cabbage may require a little more cooking time. These substitutions have not yet been tested in this recipe.
